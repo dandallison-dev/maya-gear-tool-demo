@@ -15,7 +15,7 @@ Artists enter an asset name, gear-piece types, and armor status. The tool valida
 
 ## Bullet tool
 
-[Add one sentence explaining what the Bullet tool automates and what the artist receives.]
+The Bullet tool takes the art source filename without its extension, automatically updates the relevant repository files, and exports game-ready assets for in-game testing and QA.
 
 ![Bullet tool demo](Bullet_Tool_Demo_Public.gif)
 
