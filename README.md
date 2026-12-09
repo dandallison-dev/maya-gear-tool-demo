@@ -1,9 +1,18 @@
+
+
 # maya-gear-tool-demo
 Maya art tools for gear and art implementation.
 
 # Maya Production Tools
 
-Two tools I built to speed up asset setup and reduce manual entry errors.
+Bullet and Gearset demos showing asset validation and workflow automation.
+
+# Sub Patrol
+
+Sub Patrol began as an underwater simulation where ocean health drove changes in lighting, wildlife, and visual effects. I kept the environmental restoration theme but pivoted to an arcade challenge: launch sea stars to clear urchins from the kelp while keeping otters from stealing your ammo.
+
+- [Kelp Restoration](https://youtu.be/qrkbaf7bkfo) — **Current gameplay.** A full run of the arcade challenge, from aiming sea stars and clearing urchins to the “Kelp Restored!” payoff.
+- [Ocean Health](https://youtu.be/bKujpD6k7yo) — **Early technical breakdown.** How I used Unity and C# to turn changes in ocean health into visible changes in lighting, wildlife, and effects.
 
 ## Gearset entry generator
 
